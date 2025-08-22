@@ -1,0 +1,410 @@
+{
+  "topic_classification_rules": {
+    "iam-aws-cli": {
+      "keywords": [
+        "IAM", "Identity and Access Management", "IAM role", "IAM policy", "IAM user", "IAM group",
+        "AWS CLI", "access key", "secret key", "permission", "policy", "principal", "assume role",
+        "multi-factor authentication", "MFA", "federation", "SAML", "OpenID Connect", "temporary credentials",
+        "sts", "security token service", "cross-account access", "resource-based policy",
+        "aws:PrincipalOrgID", "aws:PrincipalTag", "aws:PrincipalOrgPaths", "condition key", "Organizations",
+        "organizational unit", "OU", "bucket policy", "access control"
+      ],
+      "services": ["IAM", "STS", "AWS CLI", "Organizations"],
+      "patterns": [
+        "Create an IAM role",
+        "IAM policy",
+        "access control",
+        "permissions",
+        "authentication",
+        "authorization"
+      ]
+    },
+    "ec2-fundamentals": {
+      "keywords": [
+        "EC2", "Elastic Compute Cloud", "instance", "virtual machine", "AMI", "instance type",
+        "key pair", "security group", "placement group", "user data", "metadata", "instance profile",
+        "elastic IP", "public IP", "private IP", "launch template", "launch configuration"
+      ],
+      "services": ["EC2"],
+      "patterns": [
+        "Amazon EC2 instance",
+        "virtual server",
+        "compute capacity",
+        "instance type",
+        "launch instance"
+      ]
+    },
+    "ec2-solutions-architect": {
+      "keywords": [
+        "EC2", "placement group", "dedicated instance", "dedicated host", "spot instance",
+        "reserved instance", "savings plan", "hibernate", "nitro system", "enhanced networking",
+        "SR-IOV", "elastic fabric adapter", "cluster placement", "partition placement", "spread placement"
+      ],
+      "services": ["EC2"],
+      "patterns": [
+        "EC2 placement",
+        "instance optimization",
+        "performance enhancement",
+        "cost optimization",
+        "dedicated tenancy"
+      ]
+    },
+    "ec2-instance-storage": {
+      "keywords": [
+        "EBS", "Elastic Block Store", "EFS", "Elastic File System", "instance store", "ephemeral storage",
+        "snapshot", "volume", "IOPS", "throughput", "gp2", "gp3", "io1", "io2", "st1", "sc1",
+        "multi-attach", "encryption", "fast snapshot restore", "lifecycle manager"
+      ],
+      "services": ["EBS", "EFS", "EC2"],
+      "patterns": [
+        "EBS volume",
+        "EBS snapshot",
+        "instance store",
+        "file system",
+        "storage performance",
+        "block storage"
+      ]
+    },
+    "high-availability-scalability": {
+      "keywords": [
+        "ELB", "Elastic Load Balancer", "Application Load Balancer", "ALB", "Network Load Balancer", "NLB",
+        "Gateway Load Balancer", "GLB", "Auto Scaling", "ASG", "Auto Scaling Group", "target group",
+        "health check", "sticky session", "connection draining", "cross-zone load balancing",
+        "scaling policy", "launch template", "launch configuration", "cooldown period"
+      ],
+      "services": ["ELB", "Auto Scaling", "EC2"],
+      "patterns": [
+        "load balancer",
+        "auto scaling",
+        "high availability",
+        "scalability",
+        "distribute traffic",
+        "scaling group"
+      ]
+    },
+    "aws-fundamentals-rds": {
+      "keywords": [
+        "RDS", "Relational Database Service", "Aurora", "MySQL", "PostgreSQL", "Oracle", "SQL Server",
+        "MariaDB", "ElastiCache", "Redis", "Memcached", "Multi-AZ", "read replica", "backup",
+        "snapshot", "point-in-time recovery", "encryption", "parameter group", "option group"
+      ],
+      "services": ["RDS", "Aurora", "ElastiCache"],
+      "patterns": [
+        "database",
+        "RDS instance",
+        "Aurora cluster",
+        "read replica",
+        "database backup",
+        "cache"
+      ]
+    },
+    "route53": {
+      "keywords": [
+        "Route 53", "DNS", "domain", "hosted zone", "record", "A record", "AAAA record", "CNAME",
+        "MX record", "TXT record", "alias record", "routing policy", "simple routing", "weighted routing",
+        "latency routing", "failover routing", "geolocation routing", "geoproximity routing",
+        "multivalue routing", "health check"
+      ],
+      "services": ["Route 53"],
+      "patterns": [
+        "DNS routing",
+        "domain name",
+        "routing policy",
+        "health check",
+        "failover",
+        "geolocation"
+      ]
+    },
+    "s3-introduction": {
+      "keywords": [
+        "S3", "Simple Storage Service", "bucket", "object", "key", "storage class", "lifecycle",
+        "versioning", "static website", "CORS", "bucket policy", "ACL", "access control",
+        "pre-signed URL", "multipart upload", "transfer acceleration"
+      ],
+      "services": ["S3"],
+      "patterns": [
+        "S3 bucket",
+        "object storage",
+        "static website hosting",
+        "storage service",
+        "file upload"
+      ]
+    },
+    "aws-sdk-iam-roles": {
+      "keywords": [
+        "AWS SDK", "API", "programmatic access", "IAM role", "service role", "cross-account role",
+        "role assumption", "temporary credentials", "instance profile", "service-linked role",
+        "role chaining", "external ID", "trust policy", "assume role policy"
+      ],
+      "services": ["IAM", "STS", "SDK"],
+      "patterns": [
+        "SDK integration",
+        "programmatic access",
+        "role assumption",
+        "service integration",
+        "API access"
+      ]
+    },
+    "advanced-s3": {
+      "keywords": [
+        "S3", "storage class", "intelligent tiering", "glacier", "deep archive", "lifecycle policy",
+        "cross-region replication", "same-region replication", "S3 Select", "S3 Analytics",
+        "S3 Inventory", "S3 Batch Operations", "object lock", "compliance mode", "governance mode",
+        "MFA delete", "access points", "multi-region access points"
+      ],
+      "services": ["S3", "Glacier"],
+      "patterns": [
+        "S3 lifecycle",
+        "replication",
+        "advanced storage",
+        "compliance",
+        "data archival"
+      ]
+    },
+    "cloudfront-global-accelerator": {
+      "keywords": [
+        "CloudFront", "CDN", "Content Delivery Network", "edge location", "distribution", "origin",
+        "cache behavior", "TTL", "invalidation", "signed URL", "signed cookie", "OAI", "OAC",
+        "Global Accelerator", "anycast IP", "accelerator", "listener", "endpoint group"
+      ],
+      "services": ["CloudFront", "Global Accelerator"],
+      "patterns": [
+        "content delivery",
+        "CDN",
+        "global acceleration",
+        "edge caching",
+        "performance optimization"
+      ]
+    },
+    "aws-storage-extras": {
+      "keywords": [
+        "Storage Gateway", "File Gateway", "Volume Gateway", "Tape Gateway", "FSx", "Windows File Server",
+        "Lustre", "DataSync", "Transfer Family", "SFTP", "FTPS", "AS2", "Snowball", "Snowball Edge",
+        "Snowmobile", "Storage Lens", "Backup", "Disaster Recovery"
+      ],
+      "services": ["Storage Gateway", "FSx", "DataSync", "Snowball", "Transfer Family"],
+      "patterns": [
+        "hybrid storage",
+        "file transfer",
+        "data migration",
+        "backup solution",
+        "storage gateway"
+      ]
+    },
+    "decoupling-applications": {
+      "keywords": [
+        "SQS", "Simple Queue Service", "SNS", "Simple Notification Service", "Kinesis", "Data Streams",
+        "Data Firehose", "Data Analytics", "ActiveMQ", "message queue", "pub/sub", "fan-out",
+        "FIFO queue", "dead letter queue", "visibility timeout", "long polling", "short polling",
+        "stream processing", "real-time analytics"
+      ],
+      "services": ["SQS", "SNS", "Kinesis", "MQ"],
+      "patterns": [
+        "message queue",
+        "notification service",
+        "stream processing",
+        "decoupling",
+        "asynchronous processing"
+      ]
+    },
+    "containers-aws": {
+      "keywords": [
+        "ECS", "Elastic Container Service", "Fargate", "ECR", "Elastic Container Registry",
+        "EKS", "Elastic Kubernetes Service", "Docker", "container", "task definition",
+        "service", "cluster", "pod", "node group", "Kubernetes", "container orchestration"
+      ],
+      "services": ["ECS", "Fargate", "ECR", "EKS"],
+      "patterns": [
+        "container service",
+        "container orchestration",
+        "Kubernetes",
+        "Docker",
+        "microservices"
+      ]
+    },
+    "serverless-overview": {
+      "keywords": [
+        "Lambda", "serverless", "function", "event-driven", "trigger", "runtime", "layer",
+        "environment variable", "timeout", "memory", "concurrency", "provisioned concurrency",
+        "cold start", "warm start", "event source mapping", "destination"
+      ],
+      "services": ["Lambda"],
+      "patterns": [
+        "serverless function",
+        "event-driven architecture",
+        "function as a service",
+        "serverless computing"
+      ]
+    },
+    "serverless-architecture": {
+      "keywords": [
+        "API Gateway", "Lambda", "DynamoDB", "S3", "Cognito", "Step Functions", "EventBridge",
+        "serverless framework", "SAM", "CloudFormation", "serverless architecture pattern",
+        "microservices", "event sourcing", "CQRS"
+      ],
+      "services": ["API Gateway", "Lambda", "DynamoDB", "Step Functions", "EventBridge"],
+      "patterns": [
+        "serverless architecture",
+        "API Gateway integration",
+        "event-driven design",
+        "serverless pattern"
+      ]
+    },
+    "databases-aws": {
+      "keywords": [
+        "DynamoDB", "NoSQL", "DocumentDB", "MongoDB", "Neptune", "graph database", "Redshift",
+        "data warehouse", "ElastiCache", "TimeStream", "QLDB", "quantum ledger", "Keyspaces",
+        "Cassandra", "database migration", "DMS", "schema conversion"
+      ],
+      "services": ["DynamoDB", "DocumentDB", "Neptune", "Redshift", "QLDB", "Timestream"],
+      "patterns": [
+        "NoSQL database",
+        "graph database",
+        "data warehouse",
+        "database service",
+        "managed database"
+      ]
+    },
+    "data-analytics": {
+      "keywords": [
+        "Athena", "Glue", "EMR", "Kinesis Analytics", "QuickSight", "Data Pipeline", "Lake Formation",
+        "Redshift Spectrum", "data lake", "ETL", "data catalog", "data visualization", "big data",
+        "analytics", "business intelligence", "data processing"
+      ],
+      "services": ["Athena", "Glue", "EMR", "QuickSight", "Lake Formation"],
+      "patterns": [
+        "data analytics",
+        "big data processing", 
+        "data visualization",
+        "ETL process",
+        "data lake"
+      ]
+    },
+    "machine-learning": {
+      "keywords": [
+        "SageMaker", "machine learning", "ML", "AI", "artificial intelligence", "Comprehend",
+        "Rekognition", "Polly", "Lex", "Translate", "Transcribe", "Textract", "Personalize",
+        "Forecast", "Fraud Detector", "CodeGuru", "model training", "inference"
+      ],
+      "services": ["SageMaker", "Comprehend", "Rekognition", "Polly", "Lex"],
+      "patterns": [
+        "machine learning",
+        "AI service",
+        "model training",
+        "natural language processing",
+        "computer vision"
+      ]
+    },
+    "monitoring-audit": {
+      "keywords": [
+        "CloudWatch", "CloudTrail", "Config", "X-Ray", "monitoring", "logging", "metrics", "alarms",
+        "dashboard", "logs", "events", "audit trail", "compliance", "configuration", "tracing",
+        "distributed tracing", "observability", "performance monitoring"
+      ],
+      "services": ["CloudWatch", "CloudTrail", "Config", "X-Ray"],
+      "patterns": [
+        "monitoring service",
+        "audit logging",
+        "compliance tracking",
+        "performance monitoring",
+        "distributed tracing"
+      ]
+    },
+    "iam-advanced": {
+      "keywords": [
+        "advanced IAM", "permission boundary", "access advisor", "credential report", "access analyzer",
+        "policy simulator", "service control policy", "SCP", "organizational unit", "identity provider",
+        "SAML", "OIDC", "web identity federation", "cognito", "directory service"
+      ],
+      "services": ["IAM", "Organizations", "Cognito", "Directory Service"],
+      "patterns": [
+        "advanced access control",
+        "identity federation",
+        "permission management",
+        "access governance"
+      ]
+    },
+    "security-encryption": {
+      "keywords": [
+        "KMS", "Key Management Service", "Parameter Store", "Secrets Manager", "Shield", "WAF",
+        "GuardDuty", "Inspector", "Macie", "encryption", "key", "certificate", "SSL", "TLS",
+        "DDoS protection", "web application firewall", "threat detection", "vulnerability assessment"
+      ],
+      "services": ["KMS", "Parameter Store", "Secrets Manager", "Shield", "WAF", "GuardDuty"],
+      "patterns": [
+        "encryption service",
+        "security service",
+        "threat protection",
+        "key management",
+        "secrets management"
+      ]
+    },
+    "networking-vpc": {
+      "keywords": [
+        "VPC", "Virtual Private Cloud", "subnet", "route table", "internet gateway", "NAT gateway",
+        "VPC endpoint", "gateway endpoint", "interface endpoint", "peering", "transit gateway",
+        "Direct Connect", "VPN", "security group", "NACL", "network ACL", "flow logs",
+        "private subnet", "public subnet", "availability zone", "private network connectivity",
+        "without connectivity to the internet", "private access"
+      ],
+      "services": ["VPC", "Direct Connect", "Transit Gateway"],
+      "patterns": [
+        "virtual private cloud",
+        "network configuration",
+        "connectivity",
+        "network security",
+        "hybrid networking"
+      ]
+    },
+    "disaster-recovery-migrations": {
+      "keywords": [
+        "disaster recovery", "DR", "backup", "restore", "migration", "Application Migration Service",
+        "Server Migration Service", "Database Migration Service", "DMS", "CloudEndure", "RTO", "RPO",
+        "pilot light", "warm standby", "multi-site", "backup and restore", "replication",
+        "failover", "business continuity"
+      ],
+      "services": ["Backup", "DMS", "Application Migration Service"],
+      "patterns": [
+        "disaster recovery",
+        "data migration",
+        "business continuity", 
+        "backup strategy",
+        "failover mechanism"
+      ]
+    }
+  },
+  "classification_priority": [
+    "iam-aws-cli",
+    "ec2-fundamentals", 
+    "ec2-solutions-architect",
+    "ec2-instance-storage",
+    "high-availability-scalability",
+    "aws-fundamentals-rds",
+    "route53",
+    "s3-introduction",
+    "aws-sdk-iam-roles",
+    "advanced-s3",
+    "cloudfront-global-accelerator",
+    "aws-storage-extras",
+    "decoupling-applications",
+    "containers-aws",
+    "serverless-overview",
+    "serverless-architecture", 
+    "databases-aws",
+    "data-analytics",
+    "machine-learning",
+    "monitoring-audit",
+    "iam-advanced",
+    "security-encryption",
+    "networking-vpc",
+    "disaster-recovery-migrations"
+  ],
+  "default_topic": "ec2-fundamentals",
+  "classification_instructions": {
+    "method": "keyword_matching_with_context",
+    "scoring": "Each keyword match scores 1 point, service match scores 2 points, pattern match scores 3 points",
+    "minimum_score": 3,
+    "tie_breaker": "Use classification_priority order when scores are equal",
+    "fallback": "If no topic scores above minimum, use default_topic"
+  }
+}

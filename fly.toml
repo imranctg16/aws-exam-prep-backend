@@ -1,0 +1,23 @@
+app = "aws-exam-prep-backend"
+primary_region = "ord"  # Chicago region
+
+[build]
+dockerfile = "Dockerfile.production"
+
+[http_service]
+internal_port = 8080      # Port your app listens on inside container
+force_https = true        # Redirect HTTP to HTTPS
+auto_stop_machines = true # Stop machines when idle to save cost
+auto_start_machines = true # Start machines on incoming requests
+
+[[vm]]
+cpu_kind = "shared"       # Shared CPU (cheaper than dedicated)
+cpus = 1                  # Number of CPUs
+memory_mb = 1024          # RAM in MB
+
+[env]
+APP_ENV = "production"
+LOG_CHANNEL = "stderr"    # Send logs to Fly.dev dashboard
+SESSION_DRIVER = "file"
+CACHE_DRIVER = "file"
+QUEUE_CONNECTION = "sync"
